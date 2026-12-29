@@ -7,3 +7,12 @@ Open Pregnancy tracking from the calendar. For an active report, choose Delete r
 Delete your account
 Open the sidebar, then My Account, Account Options, and Delete account. On the deletion page, acknowledge that deletion is permanent, verify the code sent to your email, and confirm deletion. If you can’t sign in, use the email request on the account deletion page.
   Account deletion removes the account, cycle and journal records, and support messages stored in the app database. Limited keyed records may be kept to prevent repeat trials or refund abuse. Delivered support emails and backups are handled separately.
+Delete your Crimson Rhythm account
+
+1. Open **Crimson Rhythm** and sign in.
+2. Open the sidebar and select **My Account → Account Options → Delete account**.
+3. Review what will be deleted and check **I understand that deleting my account is permanent**.
+4. Select **Send verification code**. Enter the code sent to the email address linked to your account, then select **Verify code**.
+5. Select **Confirm delete account** to submit the deletion.
+
+**If you can’t sign in or have uninstalled the app**, email **support@crimsonrhythm.app** from the email address linked to your account. Use the subject **Account deletion** and ask us to delete your account and associated data. We’ll verify ownership before processing the request. Please leave passwords and health records out of the email.
